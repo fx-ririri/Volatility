@@ -1,0 +1,6 @@
+Plaintext
+pandas
+pytz
+streamlit
+streamlit-autorefresh
+yfinance
